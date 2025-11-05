@@ -1,26 +1,34 @@
-/* Ana pencere - Beyazdan Maviye Geçişli Arkaplan */
+/* === ÇİFTLİK BANKASI TEMASI (MODERN) === */
+/* ANA RENKLER:
+ * -fx-koyu-yesil: #4C7F2F; (Başlıklar, Aktif İkonlar)
+ * -fx-ana-yesil: #5A8C33; (Butonlar, Değerler)
+ * -fx-acik-yesil: #EAF3E5; (Hızlı Eylem Arka Planı)
+ * -fx-sakin-yesil: #5C6B50; (Normal Metin, Pasif İkonlar)
+ * -fx-arka-plan: #FAFFF5; (Ana Arka Plan)
+ * -fx-hata: #B94A48; (Hata Metni)
+ */
+
 .root {
     -fx-font-family: "Arial", sans-serif;
-    /* Geçiş: Üstten (beyaz) alta (mavi) */
-    -fx-background-color: linear-gradient(to bottom, #FFFFFF, #E0EFFF);
+    -fx-arka-plan: #FAFFF5;
+    -fx-background-color: -fx-arka-plan;
 }
 
-/* "Banka Adı" başlığı - Mavi arkaplan gittiği için yazı rengi değişti */
+/* === GİRİŞ EKRANI (Aynı) === */
+
 .logo {
     -fx-font-size: 32px;
     -fx-font-weight: bold;
-    -fx-text-fill: #005A9E; /* Değişti: Beyaz -> Mavi */
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
 }
 
-/* "Şifre Yenileme" ve "Hesap Oluştur" başlıkları */
 .sub-logo {
     -fx-font-size: 24px;
     -fx-font-weight: bold;
-    -fx-text-fill: #005A9E; /* Değişti: Beyaz -> Mavi */
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
     -fx-padding-bottom: 10px;
 }
 
-/* Metin giriş alanları (Kullanıcı No ve Şifre) */
 .text-field, .password-field {
     -fx-pref-width: 280px;
     -fx-font-size: 16px;
@@ -32,7 +40,6 @@
     -fx-prompt-text-fill: #A0A0A0;
 }
 
-/* DatePicker'ın içindeki metin alanı */
 .date-picker .text-field {
     -fx-font-size: 16px;
     -fx-padding: 12px;
@@ -42,22 +49,15 @@
     -fx-prompt-text-fill: #A0A0A0;
 }
 
-/* Giriş alanlarına odaklanıldığında (tıklandığında) */
-.text-field:focused, .password-field:focused {
-    -fx-border-color: #005A9E;
-    -fx-border-width: 2px;
-}
-
-/* DatePicker'a odaklanıldığında */
+.text-field:focused, .password-field:focused,
 .date-picker:focused .text-field {
-    -fx-border-color: #005A9E;
+    -fx-border-color: #4C7F2F; /* Koyu Yeşil */
     -fx-border-width: 2px;
 }
 
-/* "GİRİŞ YAP" Butonu - Stili mavi buton olarak güncelleyelim */
 .login-button {
-    -fx-background-color: #007BFF; /* Değişti: Beyaz -> Mavi */
-    -fx-text-fill: white;         /* Değişti: Mavi -> Beyaz */
+    -fx-background-color: #5A8C33; /* Ana Yeşil */
+    -fx-text-fill: white;
     -fx-font-size: 16px;
     -fx-font-weight: bold;
     -fx-padding: 12px;
@@ -66,24 +66,214 @@
 }
 
 .login-button:hover {
-    -fx-background-color: #005A9E; /* Değişti: Açık Gri -> Koyu Mavi */
+    -fx-background-color: #3A6124; /* Koyu Yeşil (Hover) */
 }
 
-/* "Şifremi Unuttum" linkleri */
 .hyperlink {
-    -fx-text-fill: #6C757D; /* Değişti: Açık Gri -> Koyu Gri */
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
     -fx-font-size: 13px;
     -fx-underline: false;
 }
 
 .hyperlink:hover {
-    -fx-text-fill: #005A9E; /* Değişti: Beyaz -> Mavi */
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
     -fx-underline: true;
 }
 
-/* Hata Mesajı Etiketi - Artık belirgin bir kırmızı olabilir */
 .error-label {
-    -fx-text-fill: #D93025; /* Değişti: Açık Kırmızı -> Koyu Kırmızı */
+    -fx-text-fill: #B94A48; /* Hata */
     -fx-font-weight: bold;
     -fx-font-size: 13px;
+}
+
+
+/* === YENİ MODERN ANA EKRAN === */
+
+.ana-ekran-layout {
+    -fx-background-color: -fx-arka-plan;
+}
+
+/* --- 1. Başlık (Avatar ve Karşılama) --- */
+.header-box {
+    -fx-background-color: -fx-arka-plan;
+}
+
+.avatar-circle {
+    -fx-background-color: #EAF3E5; /* Açık Yeşil */
+    -fx-min-width: 44px;
+    -fx-max-width: 44px;
+    -fx-min-height: 44px;
+    -fx-max-height: 44px;
+    -fx-background-radius: 22px; /* Daire */
+}
+
+.avatar-initials {
+    -fx-font-size: 16px;
+    -fx-fill: #4C7F2F; /* Koyu Yeşil */
+    -fx-font-weight: bold;
+}
+
+.header-greeting {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
+}
+
+.header-username {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
+}
+
+.logout-link-modern {
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-underline: false;
+}
+.logout-link-modern:hover {
+    -fx-text-fill: #B94A48; /* Hata Rengi */
+    -fx-underline: true;
+}
+
+
+/* --- 2. İçerik (Kartlar, Hızlı Eylemler) --- */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* Modern Bilgi Kartı (Bakiye, KK) */
+.info-card-modern {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(90,140,51,0.1), 10, 0.4, 0, 2);
+}
+
+.card-title-modern {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
+}
+
+.card-value-modern {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5A8C33; /* Ana Yeşil */
+    -fx-padding: 5px 0 10px 0;
+}
+
+.card-subtitle-modern {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
+}
+
+/* Hızlı Eylemler (Yeni) */
+.quick-actions-box {
+    -fx-padding: 10px 0;
+}
+
+.action-button-vbox {
+    -fx-min-width: 80px; /* Butonların çok küçülmesini engelle */
+}
+
+.action-button-circle {
+    -fx-background-color: #EAF3E5; /* Açık Yeşil */
+    -fx-min-width: 56px;
+    -fx-max-width: 56px;
+    -fx-min-height: 56px;
+    -fx-max-height: 56px;
+    -fx-background-radius: 28px; /* Daire */
+}
+.action-button-vbox:hover .action-button-circle {
+    -fx-background-color: #DDE8D9; /* Hafif koyu */
+}
+
+.action-button-icon {
+    -fx-fill: #5A8C33; /* Ana Yeşil */
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+.action-button-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
+    -fx-text-alignment: center;
+}
+
+/* Kampanyalar Kartı (Modern) */
+.campaigns-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(90,140,51,0.1), 10, 0.4, 0, 2);
+}
+
+.campaign-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
+    -fx-padding-bottom: 10px;
+}
+
+.campaign-link .text {
+    -fx-fill: #5A8C33; /* Ana Yeşil */
+}
+.campaign-link {
+    -fx-font-size: 15px;
+    -fx-text-fill: #5A8C33; /* Ana Yeşil */
+    -fx-underline: false;
+    -fx-border-color: transparent;
+    -fx-padding: 2px 0;
+}
+.campaign-link:hover {
+    -fx-text-fill: #3A6124; /* Koyu Yeşil (Hover) */
+    -fx-underline: true;
+}
+
+
+/* --- 3. Alt Navigasyon Menüsü (Modern İkonlu) --- */
+.nav-bar-modern {
+    -fx-background-color: white;
+    -fx-padding: 8px 0 8px 0; /* Daha ferah */
+    -fx-border-color: #E0E0E0 transparent transparent transparent;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 10, 0.0, 0, -2);
+}
+
+.nav-button-modern {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-cursor: hand;
+}
+
+/* Pasif (Normal) Durum */
+.nav-button-icon {
+    -fx-fill: #5C6B50; /* Sönük Yeşil/Gri */
+    -fx-scale-x: 1; /* SVG boyutu */
+    -fx-scale-y: 1;
+}
+.nav-button-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #5C6B50; /* Sönük Yeşil/Gri */
+}
+
+/* Aktif (Seçili) Durum */
+.nav-button-modern:selected .nav-button-icon {
+    -fx-fill: #4C7F2F; /* Koyu Yeşil */
+}
+.nav-button-modern:selected .nav-button-label {
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
+    -fx-font-weight: bold;
+}
+
+/* Hover (Fare üzerine gelince) Durum */
+.nav-button-modern:hover .nav-button-icon {
+    -fx-fill: #4C7F2F; /* Koyu Yeşil */
+}
+.nav-button-modern:hover .nav-button-label {
+    -fx-text-fill: #4C7F2F; /* Koyu Yeşil */
 }

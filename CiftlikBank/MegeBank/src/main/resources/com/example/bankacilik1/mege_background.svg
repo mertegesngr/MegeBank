@@ -1,0 +1,15 @@
+<svg width="100%" height="100%" viewBox="0 0 1000 1500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <rect width="1000" height="1500" fill="#004a80" />
+
+    <path d="M0,500 C250,350 350,650 500,500 S750,350 1000,500 L1000,0 L0,0 Z"
+          fill="#005A9E"
+          opacity="0.6" />
+
+    <path d="M0,450 C200,550 300,350 500,450 S800,550 1000,450 L1000,0 L0,0 Z"
+          fill="#007BFF"
+          opacity="0.3" />
+
+    <path d="M0,1500 C250,1300 450,1600 500,1450 S750,1300 1000,1500 L1000,1500 L0,1500 Z"
+          fill="#003D6B"
+          opacity="0.5" />
+</svg>
